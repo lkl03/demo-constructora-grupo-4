@@ -1,2 +1,7 @@
-# demo-constructora-grupo-4
-Demo web para Constructora Grupo 4 — diseñada por eterlab.
+# Constructora Grupo 4
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
